@@ -114,7 +114,7 @@ Now we just need to go back global-metadata that we modified and go to this offs
 ![image](https://user-images.githubusercontent.com/70151358/208581284-83e59618-e49d-4461-a26a-b2127f17c6f7.png)
 
 ***
-Now, just rename file to global-metadata.dat
+Now, just rename the file to global-metadata.dat
 
 
 
