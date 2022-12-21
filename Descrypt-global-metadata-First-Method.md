@@ -5,7 +5,9 @@ Hello People!
 1. Decrypted Bytes (if you don't have a file (global-metadata.dat) of some decrypted version of the game, please disregard)
 For this method you will need to use Game Guardian and also your knowledge. 
 
-You will need a decrypted global-metadata.dat, and get the first few bytes of it, just like in the image. **`(You can use programs like HxD, 010 Editor or any other program that edits hex)`**
+***
+
+> You will need a decrypted global-metadata.dat, and get the first few bytes of it, just like in the image. **`(You can use programs like HxD, 010 Editor or any other program that edits hex)`**
 
 
 put the decrypted file there
