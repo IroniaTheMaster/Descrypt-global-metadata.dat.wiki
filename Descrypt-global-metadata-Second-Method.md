@@ -124,3 +124,7 @@ Follow the steps
 Just save. 
 
 ### In case any error occurs when making the dump, whatever it may be, just take the values ​​of the byte that was shown in the command above, search in a hexadecimal editor, and then delete everything upwards, just like the first tutorial.
+
+
+
+Obs: When I made this tutorial, the game I made it in was the same as the previous one, but it updated and ended up removing protection from global-metadata.dat, so it kind of was in vain 😭😂
