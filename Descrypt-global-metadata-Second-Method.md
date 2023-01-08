@@ -85,7 +85,7 @@ you will use the script that is here [link](https://raw.githubusercontent.com/Ir
 
 Run the script with "**frida -Uf com.game -l .\script.js**"
 
-![image](https://user-images.githubusercontent.com/70151358/211213356-df1920ad-b7a9-4fe6-b271-7760ee287106.png)
+![image](https://user-images.githubusercontent.com/70151358/211224067-7e288035-c241-44a0-b596-3c42de8fb635.png)
 
 ### After executing the script, it will give the offset where the global-metadata.dat is allocated
 
