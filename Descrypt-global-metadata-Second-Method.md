@@ -1,10 +1,6 @@
 # Well, you couldn't find the global-metadata.dat in the first method?
 
-***
-
-
 `So I will give you a brief introduction of the necessary program this time.`
-
 ***
 
 ## IDA Pro
